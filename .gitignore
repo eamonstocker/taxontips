@@ -1,0 +1,25 @@
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.bcf
+*.blg
+*.bbl
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+
+# Local scratch images
+tmp_*.png
+
+# Optional regenerated intermediates
+output/coeffs/
+output/figdata/
+output/logs/
+data/derived/
